@@ -1,0 +1,13 @@
+services:
+  # PostgresSQL database
+  db:
+    # The Docker image of postgres
+    image: postgres:latest
+    # The posts to expose to the host container
+    # 5432 is the default PostgreSQL port
+    ports:
+      - "5432:5432"
+    # If running container is accidentally killed, Docker Compose will restart it
+    restart: always
+    environment:
+      POSTGRES_PASSWORD: changemeinprod!

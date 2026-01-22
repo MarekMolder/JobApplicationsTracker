@@ -1,0 +1,175 @@
+# ============================================
+# Java / Spring Boot (Backend)
+# ============================================
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Maven
+backend/target/
+backend/pom.xml.tag
+backend/pom.xml.releaseBackup
+backend/pom.xml.versionsBackup
+backend/pom.xml.next
+backend/release.properties
+backend/dependency-reduced-pom.xml
+backend/buildNumber.properties
+backend/.mvn/timing.properties
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Gradle (if used)
+backend/.gradle/
+backend/build/
+backend/!gradle/wrapper/gradle-wrapper.jar
+backend/!**/src/main/**/build/
+backend/!**/src/test/**/build/
+
+# Eclipse
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.metadata
+backend/bin/
+backend/tmp/
+backend/*.tmp
+backend/*.bak
+backend/*.swp
+backend/*~.nib
+backend/local.properties
+backend/.loadpath
+backend/.externalToolBuilders/
+backend/.recommenders/
+
+# IntelliJ IDEA
+backend/.idea/
+backend/*.iml
+backend/*.iws
+backend/*.ipr
+backend/out/
+backend/.idea_modules/
+
+# VS Code
+backend/.vscode/
+
+# Package Files
+backend/*.jar
+backend/*.war
+backend/*.nar
+backend/*.ear
+backend/*.zip
+backend/*.tar.gz
+backend/*.rar
+
+# Application properties with sensitive data (keep template)
+backend/src/main/resources/application-local.properties
+backend/src/main/resources/application-prod.properties
+
+# ============================================
+# Node.js / React / Vite (Frontend)
+# ============================================
+
+# Dependencies
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+
+# Testing
+frontend/coverage/
+frontend/.nyc_output
+
+# Production
+frontend/build/
+frontend/dist/
+frontend/.vite/
+
+# Environment variables
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
+
+# Editor directories and files
+frontend/.vscode/
+frontend/.idea/
+frontend/.DS_Store
+frontend/*.suo
+frontend/*.ntvs*
+frontend/*.njsproj
+frontend/*.sln
+frontend/*.sw?
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================================
+# Project Root
+# ============================================
+
+# IntelliJ IDEA (root level)
+*.iml
+.idea/
+.idea_modules/
+
+# VS Code (root level)
+.vscode/
+
+# Eclipse (root level)
+.classpath
+.project
+.settings/
+
+# Maven wrapper (keep mvnw, ignore wrapper jar)
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ============================================
+# Database
+# ============================================
+
+# H2 Database files
+*.db
+*.mv.db
+*.trace.db
+
+# PostgreSQL dumps
+*.sql
+!backend/src/main/resources/schema.sql
+
+# ============================================
+# Docker
+# ============================================
+
+# Docker volumes (if using docker-compose)
+docker-volumes/
+
+# ============================================
+# Documentation (optional - keep if you want)
+# ============================================
+
+# Uncomment if you don't want to track docs
+# *.md
+# !README.md
